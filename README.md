@@ -70,4 +70,15 @@ The project is currently in its **first functional beta phase**.
 - [ ] **Cloud Sync**: Optional end-to-end encrypted backup.
 
 ---
+
+## 📱 Screenshots
+<p align="center">
+  <img src="1000000636.jpg" width="200">
+  <img src="1000000637.jpg" width="200">
+  <img src="1000000638.jpg" width="200">
+  <img src="1000000639.jpg" width="200">
+  <img src="1000000640.jpg" width="200">
+  
+</p>
+
 *Developed by [Ton Nom/Pseudo]. Dedicated to those who believe performance is built on structure.*

@@ -81,4 +81,4 @@ The project is currently in its **first functional beta phase**.
   
 </p>
 
-*Developed by [Ton Nom/Pseudo]. Dedicated to those who believe performance is built on structure.*
+*Developed by ymzindustry. Dedicated to those who believe performance is built on structure.*

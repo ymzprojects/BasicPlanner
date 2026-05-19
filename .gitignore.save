@@ -1,0 +1,25 @@
+# Dossiers système
+.anaconda/
+.conda/
+.cache/
+.vscode-server/
+sandbox/
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/nawxccxcwxwxl:x,c;,<nw ,;zpel"eldCDS?KAOZ.2£vEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
